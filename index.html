@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tommy's Boyz Landscaping LLC | Tampa, FL</title>
+  <meta name="description" content="Tommy's Boyz Landscaping LLC — professional Landscaping & Gardening services in Tampa, FL." />
+  <meta property="og:title" content="Tommy's Boyz Landscaping LLC | Tampa, FL" />
+  <meta property="og:description" content="Professional Landscaping & Gardening services in Tampa, FL." />
+  <meta property="og:image" content="/tmp/agy_images/TOMMYS-BOYZ-0531/hero.webp" />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <style>
+    /* ===== RESET ===== */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Sora', sans-serif;
+      color: #2a1f1a;
+      background: #FDFAF6;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    :root {
+      --accent:      #057a55;
+      --accent-dark: #065f46;
+      --accent-bg:   #057a5514;
+      --ink:         #2a1f1a;
+      --ink-2:       #6b5c50;
+      --ink-3:       #a09590;
+      --cream-1:     #FDFAF6;
+      --cream-2:     #F5EFE6;
+      --cream-3:     #EDE5D8;
+      --border:      #e5ddd5;
+      --white:       #ffffff;
+    }
+
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+
+    /* ===== TOP BAR ===== */
+    .topbar {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      padding: clamp(12px, 3vw, 16px) clamp(16px, 5vw, 48px);
+    }
+    .topbar-inner {
+      max-width: 960px; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    }
+    .topbar-brand { font-size: clamp(0.9rem, 3vw, 1.05rem); font-weight: 700; color: var(--ink); }
+    .topbar-phone {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: var(--accent);
+      color: #fff;
+      font-size: clamp(0.75rem, 2.5vw, 0.88rem);
+      font-weight: 700;
+      padding: clamp(7px, 2vw, 10px) clamp(14px, 3vw, 20px);
+      border-radius: 99px;
+      transition: background 0.15s;
+    }
+    .topbar-phone:hover { background: var(--accent-dark); }
+
+    /* ===== HERO — split layout, business image left ===== */
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      min-height: clamp(380px, 60vw, 560px);
+    }
+    .hero-img-col {
+      background-image: url('/tmp/agy_images/TOMMYS-BOYZ-0531/hero.webp');
+      background-size: cover;
+      background-position: center;
+      min-height: clamp(200px, 35vw, 320px);
+    }
+    .hero-text-col {
+      background: var(--white);
+      display: flex; flex-direction: column; justify-content: center;
+      padding: clamp(32px, 6vw, 64px) clamp(24px, 5vw, 56px);
+    }
+    .hero-badge {
+      display: inline-block;
+      background: var(--accent-bg);
+      color: var(--accent);
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 4px;
+      margin-bottom: clamp(14px, 3vw, 20px);
+    }
+    .hero h1 {
+      font-size: clamp(1.8rem, 5vw, 3rem);
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.12;
+      letter-spacing: -0.02em;
+      margin-bottom: clamp(10px, 2vw, 14px);
+    }
+    .hero-sub {
+      font-size: clamp(0.88rem, 2.5vw, 1.05rem);
+      color: var(--ink-2);
+      margin-bottom: clamp(18px, 3vw, 26px);
+      line-height: 1.55;
+    }
+    .hero-rating {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-size: 0.85rem;
+      color: var(--ink-2);
+      margin-bottom: clamp(20px, 4vw, 28px);
+      display: flex;
+    }
+    .hero-stars { color: #f59e0b; letter-spacing: 1px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn-primary {
+      display: inline-flex; align-items: center; gap: 7px;
+      background: var(--accent);
+      color: #fff;
+      font-size: clamp(0.82rem, 2.5vw, 0.95rem);
+      font-weight: 700;
+      padding: clamp(10px, 2vw, 13px) clamp(16px, 3.5vw, 22px);
+      border-radius: 8px;
+      transition: background 0.15s, transform 0.15s;
+    }
+    .btn-primary:hover { background: var(--accent-dark); transform: translateY(-1px); }
+    .btn-outline {
+      display: inline-flex; align-items: center; gap: 7px;
+      background: transparent;
+      color: var(--ink);
+      border: 1.5px solid var(--border);
+      font-size: clamp(0.82rem, 2.5vw, 0.95rem);
+      font-weight: 600;
+      padding: clamp(10px, 2vw, 13px) clamp(16px, 3.5vw, 22px);
+      border-radius: 8px;
+      transition: border-color 0.15s, color 0.15s;
+    }
+    .btn-outline:hover { border-color: var(--accent); color: var(--accent); }
+
+    /* ===== WRAP ===== */
+    .wrap { max-width: 960px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 48px); }
+    .wrap--narrow { max-width: 680px; }
+
+    /* ===== SECTIONS ===== */
+    .section { padding: clamp(48px, 8vw, 80px) 0; }
+    .section--tinted { background: var(--cream-2); }
+    .section--white  { background: var(--white); }
+    .section-header { margin-bottom: clamp(24px, 4vw, 36px); }
+    .section-label {
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+    .section-title {
+      font-size: clamp(1.4rem, 4vw, 2rem);
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.2;
+    }
+
+    /* ===== SERVICES — illustrated cards ===== */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
+      gap: clamp(14px, 2.5vw, 20px);
+    }
+    .service-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: clamp(20px, 3.5vw, 28px);
+      transition: box-shadow 0.2s, transform 0.2s, border-color 0.2s;
+    }
+    .service-card:hover {
+      box-shadow: 0 8px 32px rgba(42, 31, 26, 0.1);
+      transform: translateY(-4px);
+      border-color: var(--accent);
+    }
+    .service-icon {
+      font-size: clamp(1.6rem, 4vw, 2.2rem);
+      line-height: 1;
+      margin-bottom: clamp(12px, 2vw, 16px);
+    }
+    .service-card h3 {
+      font-size: clamp(0.88rem, 2.5vw, 1rem);
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: 6px;
+      line-height: 1.3;
+    }
+    .service-card p {
+      font-size: clamp(0.78rem, 2vw, 0.85rem);
+      color: var(--ink-2);
+      line-height: 1.6;
+    }
+
+    /* ===== INFO STRIP ===== */
+    .info-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+      gap: clamp(12px, 2vw, 16px);
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: clamp(20px, 3.5vw, 28px);
+    }
+    .info-item {}
+    .info-item-label {
+      font-size: 0.65rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--ink-3);
+      margin-bottom: 6px;
+    }
+    .info-item-value {
+      font-size: clamp(0.88rem, 2.5vw, 0.98rem);
+      color: var(--ink);
+      font-weight: 500;
+      line-height: 1.45;
+    }
+    .info-item a.info-link {
+      color: var(--accent);
+      font-weight: 600;
+    }
+    .info-item a.info-link:hover { opacity: 0.8; }
+
+    /* ===== MAP ===== */
+    .map-wrap {
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      margin-top: clamp(16px, 3vw, 24px);
+    }
+    .map-wrap iframe { width: 100%; height: clamp(200px, 28vw, 280px); border: 0; display: block; }
+
+    /* ===== FOOTER ===== */
+    footer {
+      background: var(--ink);
+      padding: clamp(28px, 5vw, 44px) clamp(16px, 4vw, 48px);
+      text-align: center;
+    }
+    .footer-inner { max-width: 960px; margin: 0 auto; }
+    footer p { font-size: 0.8rem; color: rgba(255,255,255,0.45); line-height: 1.8; }
+    footer a { color: rgba(255,255,255,0.6); transition: color 0.15s; }
+    footer a:hover { color: rgba(255,255,255,0.9); }
+
+    /* ===== STICKY BAR ===== */
+    .sticky-bar {
+      position: fixed; bottom: 0; left: 0; right: 0;
+      background: rgba(253, 250, 246, 0.97);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-top: 1px solid var(--border);
+      padding: clamp(10px, 2vw, 14px) clamp(16px, 4vw, 24px);
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      z-index: 100;
+      box-shadow: 0 -4px 24px rgba(42, 31, 26, 0.08);
+    }
+    .sticky-bar-info { min-width: 0; }
+    .sticky-bar-name {
+      font-size: clamp(0.8rem, 2.5vw, 0.9rem);
+      font-weight: 700;
+      color: var(--ink);
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    .sticky-bar-phone { font-size: clamp(0.7rem, 2vw, 0.78rem); color: var(--ink-2); }
+    .sticky-cta {
+      background: var(--accent);
+      color: #fff;
+      font-weight: 700;
+      font-size: clamp(0.8rem, 2.5vw, 0.9rem);
+      padding: clamp(8px, 2vw, 11px) clamp(16px, 3vw, 22px);
+      border-radius: 8px;
+      white-space: nowrap; flex-shrink: 0;
+      display: flex; align-items: center; gap: 6px;
+      transition: background 0.15s;
+    }
+    .sticky-cta:hover { background: var(--accent-dark); }
+    .pad-bottom { height: clamp(64px, 10vw, 80px); }
+
+    /* ===== MOBILE — stack hero ===== */
+    @media (max-width: 640px) {
+      .hero {
+        grid-template-columns: 1fr;
+        min-height: unset;
+      }
+      .hero-img-col { min-height: clamp(200px, 50vw, 280px); }
+      .hero-text-col { padding: clamp(24px, 6vw, 36px) clamp(16px, 5vw, 24px); }
+      .services-grid { grid-template-columns: 1fr; }
+      .info-strip { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 380px) {
+      .topbar-inner { flex-wrap: wrap; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ===== TOP BAR ===== -->
+<div class="topbar">
+  <div class="topbar-inner">
+    <div class="topbar-brand">Tommy's Boyz Landscaping LLC</div>
+    <a href="tel:(813) 381-8417" class="topbar-phone">📞 (813) 381-8417</a>
+  </div>
+</div>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <div class="hero-text-col">
+    <div class="hero-badge">Landscaping & Gardening</div>
+    <h1>Tommy's Boyz Landscaping LLC</h1>
+    <p class="hero-sub">Professional Landscaping & Gardening services in Tampa, FL. Reliable, thorough, and built on genuine 5-star reviews.</p>
+    <div class="hero-rating" style="display: flex;">
+      <span class="hero-stars">★★★★★</span>
+      <span>5.0 · 1 Google reviews</span>
+    </div>
+    <div class="hero-actions">
+      <a href="tel:(813) 381-8417" class="btn-primary">📞 Call Now</a>
+      <a href="#" target="_blank" rel="noopener" class="btn-outline">📍 See on Google</a>
+    </div>
+  </div>
+  <div class="hero-img-col" aria-hidden="true"></div>
+</section>
+
+<!-- ===== SERVICES ===== -->
+<section class="section section--tinted">
+  <div class="wrap">
+    <div class="section-header">
+      <div class="section-label">What We Do</div>
+      <h2 class="section-title">Our Services</h2>
+    </div>
+    <div class="services-grid">
+
+    <div class="service-card">
+      <div class="service-icon">🌿</div>
+      <h3>Lawn Mowing & Maintenance</h3>
+      <p>Regular mowing, edging, and lawn care to keep your yard looking sharp.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🌿</div>
+      <h3>Tree & Shrub Trimming</h3>
+      <p>Expert pruning to shape your plants and improve curb appeal.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🌿</div>
+      <h3>Mulching & Bed Prep</h3>
+      <p>Fresh mulch, weed control, and flower bed installation.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🌿</div>
+      <h3>Landscape Design</h3>
+      <p>Custom landscape plans to transform your outdoor space.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🌿</div>
+      <h3>Irrigation & Drainage</h3>
+      <p>Sprinkler system installation, repair, and water management.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🌿</div>
+      <h3>Seasonal Cleanup</h3>
+      <p>Spring and fall cleanup — leaf removal, aeration, and more.</p>
+    </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== INFO + MAP ===== -->
+<section class="section section--white">
+  <div class="wrap wrap--narrow">
+    <div class="section-header">
+      <div class="section-label">Find Us</div>
+      <h2 class="section-title">Contact &amp; Location</h2>
+    </div>
+    <div class="info-strip">
+      <div class="info-item">
+        <div class="info-item-label">📍 Address</div>
+        <div class="info-item-value">Tampa, FL (phone 813 area code = Tampa)</div>
+      </div>
+      <div class="info-item">
+        <div class="info-item-label">📞 Phone</div>
+        <div class="info-item-value"><a href="tel:(813) 381-8417" class="info-link">(813) 381-8417</a></div>
+      </div>
+      <div class="info-item">
+        <div class="info-item-label">🕐 Service Area</div>
+        <div class="info-item-value">Tampa, FL &amp; surrounding areas</div>
+      </div>
+    </div>
+    <div class="map-wrap">
+      <iframe
+        title="Tommy's Boyz Landscaping LLC location"
+        loading="lazy"
+        allowfullscreen
+        referrerpolicy="no-referrer-when-downgrade"
+        src="https://www.google.com/maps?q=Tampa+FL+(phone+813+area+code+=+Tampa)&amp;output=embed">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="footer-inner">
+    <p><strong>Tommy's Boyz Landscaping LLC</strong> &nbsp;·&nbsp; Tampa, FL (phone 813 area code = Tampa)</p>
+    <p style="margin-top:8px;">(813) 381-8417</p>
+    <p style="margin-top:12px;">Preview site built by <a href="https://clawops.studio" target="_blank">ClawOps Studio</a></p>
+  </div>
+</footer>
+
+<!-- ===== STICKY CTA ===== -->
+<div class="pad-bottom"></div>
+<div class="sticky-bar">
+  <div class="sticky-bar-info">
+    <div class="sticky-bar-name">Tommy's Boyz Landscaping LLC</div>
+    <div class="sticky-bar-phone">(813) 381-8417</div>
+  </div>
+  <a href="tel:(813) 381-8417" class="sticky-cta">📞 Call Now</a>
+</div>
+
+</body>
+</html>
